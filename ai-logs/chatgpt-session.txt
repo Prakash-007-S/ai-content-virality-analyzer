@@ -1,0 +1,10 @@
+AI Usage Log: ChatGPT (or similar LLMs)
+
+This document serves as a placeholder and log indicating that AI-assisted discussions and brainstorming were utilized during the development of the AI Content Virality Analyzer.
+
+Summary of AI Assistance:
+- Consulted for general logic structuring and architecture planning.
+- Used to brainstorm algorithmic weighting strategies for virality scores based on raw media features (such as motion energy and contrast).
+- Provided guidance on structuring PyTorch tensors and resolving library dependency issues.
+
+(No direct, copy-pasted generated code without review was used. All suggestions were manually integrated, tested, and modified to fit the specific requirements of this Next.js and FastAPI stack.)
